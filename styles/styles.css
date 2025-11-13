@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+     font-family: "Raleway", sans-serif;
+     margin-bottom: 200px;
+}
+
+/* header  */
+.header{
+    background-image: url(../Assets/Hero-bg.png);
+    height: 698px;
+    margin: 0 auto;
+    padding-top: 50px;
+
+}
+
+/* Navbar styles */
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 150px;
+    
+}
+
+nav ul li{
+    list-style: none;
+    margin-right: 50px;
+}
+
+nav li a{
+    text-decoration: none;
+}
+
+.logo{
+    font-size: 34px;
+    font-weight: 900;
+    color: #4E47FF;
+}
+.sing-up{
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border: 1px solid #4E47FF;
+    background-color: #4E47FF;
+    padding: 12px 36px;
+    border-radius: 10px;
+}
+
+.nav-title{
+    text-align: center;
+    margin-top: 200px;
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.stay-button{
+     font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border: 1px solid #4E47FF;
+    background-color: #4E47FF;
+    padding: 12px 36px;
+    border-radius: 8px;
+    margin-left: 45%;
+    margin-top: 20px;
+}
+
+/* action-container styles */
+.action-container{
+    display: flex;
+    width: 1140px;
+    height: 328px;
+    margin: 40px auto;
+    gap: 240px;
+    margin-top: 116px;
+}
+
+.see-text{
+    margin:  62.5px 0;
+}
+.see-title{
+    font-size: 42px;
+    font-weight: bold;
+}
+.see-description{
+    font-size: 24px;
+}
+.see-button{
+     font-size: 16px;
+    font-weight: bold;
+    color: white;
+    border: 1px solid #4E47FF;
+    background-color: #4E47FF;
+    padding: 12px 36px;
+    border-radius: 10px;
+}
+.see-img img{
+    margin-left: 30px;
+    border-radius: 48px;
+}
+/* rate-container styles */
+.rate-container{
+    width: 1140px;
+    height: 350px;
+    margin: 0 auto;
+    background-color: #4d47ff1c;
+    border: 1px solid #e8e9fd;
+    margin-top: 116px;
+    border-radius: 24px;
+}
+.rate-title{
+    font-size: 38px;
+    font-weight: bold;
+    text-align: center;
+    color: #252432;
+}
+.rate{
+    display: flex;
+    justify-content: space-around;
+    gap: 158px;
+}
+
+.rate-1 h1{
+    font-size: 80px;
+    font-weight: bold;
+    color: #4E47FF;
+}
+.rate-1 p{
+    font-size: 24px; 
+    color: #000000;
+    opacity: 0.5;
+    
+}
+
+/* card section styles */
+.card{
+    width: 1140px;
+    height: 342px;
+    margin: 0 auto;
+    margin-top: 137px;
+   
+}
+.card-title{
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.card-container{
+    display: flex;
+    
+}
+.card-constant{
+    margin-left: 20px;
+    width: 366px;
+    height: 243px;
+    border-radius: 14px;
+    box-shadow: 0px 6px 50px 0px rgb(0, 0,0, 0.06);
+    
+    
+}
+.card-subcontinent{
+    display: flex;
+    gap: 20px;
+}
+.card-img img{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+.review-info {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.review-name {
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.review-date {
+  font-size: 14px;
+  color: #9aa0a6;
+  margin: 0;
+}
+
+.card-gap{
+    margin-left: 20px;
+}
+.stars {
+  color: #ffa500; 
+  font-size: 24px; 
+  letter-spacing: 3px; 
+  margin-top: 10px;
+}
+/* focus-container styles */
+.focus-container{
+    width: 1140px;
+    height: 696px;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+.focus-text{
+    margin-top: 130px;
+}
+.focus-title{
+    font-size: 50px;
+    font-weight: bold;
+}
+.focus-discription{
+    font-size: 18px;
+    opacity: 0.5;
+}
+
+.focus-img img{
+    margin-top: 20px;
+    width: 840px;
+    height: 364px;
+    border-radius: 48px;
+}
+
+/* footer styles */
+.form-container{
+    display: flex;
+    /* width: 1140px; */
+    height: 632px;
+    margin: 0 auto;
+    background-color: #4d47ff1c;
+    padding-left: 420px;
+    padding-right: 420px;
+}
+
+.form-title{
+    margin-top: 200px   ;
+    font-size: 97px;
+    font-weight: bold;
+}
+
+.form{
+    margin-top: 71px ;
+    margin-left: 115px;
+    
+}
+
+footer input[type="email"], footer input[type="text"], footer textarea{
+    height: 64px;
+    border-radius: 10px;
+    display: block;
+    width: 100%;
+    padding: 10px 40px;
+    margin-bottom: 24px;
+    border: none;
+
+}
+.email{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.email-text{
+    font-size: 20px;
+}
+
+.text{
+    padding: 32px 20px;
+}
+
+/* Main Footer */
+.footer{
+    width: 1440px;
+    height: 428px;
+    margin: 104px auto;
+    text-align: center;
+    
+}
+.logo{
+    
+    margin: 0;
+}
+.footer h1{
+    font-size: 100px;
+    font-weight: 900;
+    color: #4E47FF;
+}
+.footer p{
+    font-size: 18px;
+    opacity: 0.5;
+    margin: 0;
+}
+
+.section{
+    display: flex; 
+    gap: 60px;
+    margin-top: 80px;
+    margin-left: 500px;
+    
+}
+
+.section li{
+    list-style: none;
+}
+
+.section a{
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+}
